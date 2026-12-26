@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simulador de Parquímetro</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Parquímetro</h1>
+    <p class="subtitle">Informe o valor em dinheiro para calcular o tempo e o troco.</p>
+
+    <ul class="tabela-precos">
+      <li><strong>30 min</strong> — R$ 1,50</li>
+      <li><strong>60 min</strong> — R$ 2,00</li>
+      <li><strong>90 min</strong> — R$ 2,50</li>
+      <li><strong>120 min</strong> — R$ 3,00</li>
+    </ul>
+
+    <form id="parquimetro-form">
+      <label for="valor-input">Valor inserido (R$)</label>
+      <input
+        type="number"
+        id="valor-input"
+        step="0.01"
+        min="0"
+        placeholder="Ex: 2.50"
+        required
+      />
+      <button type="submit">Calcular</button>
+    </form>
+
+    <section id="resultado" class="resultado" aria-live="polite"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
